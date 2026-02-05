@@ -1,0 +1,1 @@
+worker: python discord_welcomer_bot.py
